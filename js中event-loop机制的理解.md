@@ -5,6 +5,11 @@
 ######  4.如果这个macrotask中还有microtask queue的话，执行microtask
 ######  5.将任务加到microtask中，执行
 
+***
+
 macrotasks: setTimeout setInterval setImmediate I/O UI渲染
+
+***
+
 microtasks: Promise process.nextTick Object.observe MutationObserver
 [具体机制解释参照](https://github.com/ccforward/cc/issues/48) 
