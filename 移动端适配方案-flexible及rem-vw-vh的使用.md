@@ -12,4 +12,6 @@
 ***
 
 
-[移动端适配方案补充](https://github.com/simaQ/cssfun/issues/1)
+[移动端适配方案补充](https://github.com/simaQ/cssfun/issues/1)  
+***
+  [flexible.js使用](https://github.com/amfe/article/issues/17)
