@@ -13,6 +13,6 @@
 ##### 或者
 
 ***
-`const NewsDetail=r=>require(['@/views/NewsDetail'],resolve)`
+`const NewsDetail=r=>require(['@/views/NewsDetail'],r)`
 
 ***
