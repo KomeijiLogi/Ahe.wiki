@@ -6,6 +6,7 @@
 ###### 例子如下:
 ***
 
+
 var sleep = function (time) {
 
     return new Promise(function (resolve, reject) {
@@ -17,6 +18,7 @@ var sleep = function (time) {
     })
 };
 
+
 var start = async function () {
    
     console.log('start');
@@ -24,5 +26,6 @@ var start = async function () {
     console.log('end');
 
 };
+
 
 start();
